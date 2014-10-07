@@ -9,7 +9,7 @@ A short list of resources and blog posts:
 
 # Presentations
 
-- (Presentation at EARL conference, Sept 2014](http://www.slideshare.net/RevolutionAnalytics/through-the-firewall-with-minicran?ref=http://blog.revolutionanalytics.com/2014/10/introducing-minicran.html)
+- [Presentation at EARL conference, Sept 2014](http://www.slideshare.net/RevolutionAnalytics/through-the-firewall-with-minicran?ref=http://blog.revolutionanalytics.com/2014/10/introducing-minicran.html)
 
 
 # Other people blogging
