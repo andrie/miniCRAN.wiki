@@ -1,6 +1,6 @@
 A short list of resources and blog posts:
 
-# Revolutions blog posts:
+# My blog posts:
 
 - [Introducing miniCRAN: an R package to create a private CRAN repository](http://blog.revolutionanalytics.com/2014/10/introducing-minicran.html)
 
