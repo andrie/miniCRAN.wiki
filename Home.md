@@ -16,3 +16,7 @@ A short list of resources and blog posts:
 
 - Markus Gesman: [Managing R package dependencies](http://www.magesblog.com/2014/09/managing-r-package-dependencies.html)
 
+- [Using R in Myanmar](http://blog.revolutionanalytics.com/2015/04/r-in-myanmar.html)
+
+
+
