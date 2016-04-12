@@ -18,5 +18,7 @@ A short list of resources and blog posts:
 
 - [Using R in Myanmar](http://blog.revolutionanalytics.com/2015/04/r-in-myanmar.html)
 
+- [Teaching in Yangon](http://software-carpentry.org/blog/2015/03/teaching-in-yangon.html)
+
 
 
