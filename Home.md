@@ -26,6 +26,8 @@ A short list of resources and blog posts:
 
 - Steph Locke: [miniCRAN – developing internal CRAN Repositories](http://www.mango-solutions.com/wp/2016/01/minicran-developing-internal-cran-repositories/)
 
+- Karl Broman: [miniCRAN](http://kbroman.org/blog/2017/05/23/minicran/)
+
 # Using miniCRAN with packrat
 
 - [How to Set Up a Custom CRAN-like Repository](https://rstudio.github.io/packrat/custom-repos.html)
